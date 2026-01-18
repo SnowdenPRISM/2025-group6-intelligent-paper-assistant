@@ -1,0 +1,23 @@
+app:
+  name: "智能论文助手"
+  version: "1.0.0"
+  debug: true
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 1
+
+llm:
+  default_model: "gpt-3.5-turbo"
+  openai_api_key: "${OPENAI_API_KEY}"
+  temperature: 0.3
+  max_tokens: 1000
+
+file_storage:
+  upload_dir: "./uploads"
+  max_file_size: 10485760
+  allowed_extensions: [".docx", ".pdf", ".txt"]
+
+database:
+  url: "sqlite:///./data/paper_assistant.db"

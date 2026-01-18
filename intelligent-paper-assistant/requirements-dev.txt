@@ -1,0 +1,16 @@
+# requirements-dev.txt
+-r requirements.txt  # 包含基础依赖
+
+# 开发工具
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.0
+pre-commit==3.5.0
+
+# 文档生成
+mkdocs==1.5.3
+mkdocs-material==9.5.3
+
+# 代码质量
+pylint==3.0.3
+bandit==1.7.5
